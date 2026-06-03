@@ -1,0 +1,23 @@
+# YouTube channels to watch — one per line.
+# Accepts @handle, a full channel URL, or a /videos or playlist URL.
+# Lines starting with # and blank lines are ignored.
+https://www.youtube.com/@ofmwizard
+https://www.youtube.com/@willmammone
+https://www.youtube.com/@DrHadiH
+https://www.youtube.com/@Patrykof
+https://www.youtube.com/@bjornolsenofficial
+https://www.youtube.com/@PattyOFM
+https://www.youtube.com/@SECRT_OFM
+https://www.youtube.com/@Ellis_Lacy
+https://www.youtube.com/@gavinmagoon
+https://www.youtube.com/@SWCEO
+https://www.youtube.com/@Lucapritchardceo
+https://www.youtube.com/@onlyhustlas
+https://www.youtube.com/@tdmbusiness
+https://www.youtube.com/@damirnurz
+https://www.youtube.com/@Lachlan.Nicholsen
+https://www.youtube.com/@B9Agency
+https://www.youtube.com/@markusshussle
+https://www.youtube.com/@OliverSmole
+https://www.youtube.com/@hunterezraofm
+https://www.youtube.com/@facelessfrancis

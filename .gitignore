@@ -1,0 +1,24 @@
+# secrets & auth — never commit
+.env
+session.session
+session.session-journal
+# Telegraph access token
+telegraph_account.json
+
+# generated/private data — audio, transcripts, summaries, channel/topic ids, state
+data/
+reports/
+# generated wiki markdown (canonical copy is on Telegraph)
+wiki/
+*_channel.txt
+*_topics.json
+# cached page paths/urls/pinned ids
+telegraph_pages.json
+*.bak
+seen.jsonl
+log.txt
+
+# python
+venv/
+__pycache__/
+*.pyc

@@ -1,0 +1,9 @@
+yt-dlp
+faster-whisper
+telethon
+anthropic
+python-dotenv
+# GPU (CUDA 12) runtime libs for faster-whisper / ctranslate2.
+# Harmless on CPU-only machines; ignored when device falls back to cpu.
+nvidia-cublas-cu12
+nvidia-cudnn-cu12
